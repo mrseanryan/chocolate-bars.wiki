@@ -1,0 +1,12 @@
+# chocolate-bars TODO
+
+* [ ] setup infra
+
+* [ ] scan a folder of images and present a browsable summary
+* [ ] show image thumbnail and histogram
+
+* [ ] show additional image properties such as file size, image size
+
+* [ ] show exif tags where available (JPEG files)
+
+* [ ] test from cli, as global install
