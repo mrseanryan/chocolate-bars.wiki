@@ -10,7 +10,7 @@
 
 * [ ] limit to 25 images
 
-* [ ] add grid structure to dynamic HTML
+* [ ] add grid structure to dynamic HTML (react ?)
 
 * [ ] show histogram (bars background!)
 
