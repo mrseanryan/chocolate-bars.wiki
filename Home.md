@@ -11,4 +11,5 @@
 
 * [ ] show exif tags where available (JPEG files)
 
+* [ ] how to run with electron, as single command `chocolate-bars` ?
 * [ ] test from cli, as global install
