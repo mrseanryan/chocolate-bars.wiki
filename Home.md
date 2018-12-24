@@ -4,10 +4,13 @@
 
 * [x] setup infra
 
-* [ ] scan a folder of images and present a browsable summary
+* [x] scan a folder of images and present a browsable summary
 
-* [ ] show image thumbnail (via sharp)
-* [ ] show histogram
+* [x] show image thumbnail (via sharp)
+
+* [ ] add grid structure to dynamic HTML
+
+* [ ] show histogram (bars background!)
 
 * [ ] show additional image properties such as file size, image size
 
