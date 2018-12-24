@@ -2,7 +2,7 @@
 
 # chocolate-bars TODO
 
-* [ ] setup infra
+* [x] setup infra
 
 * [ ] scan a folder of images and present a browsable summary
 * [ ] show image thumbnail and histogram
