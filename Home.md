@@ -21,7 +21,8 @@
 * [ ] optimize - resize 1 image at a time
 * [ ] add paging, so remove limit
 
---- future
+---
+## future
 
 * [ ] how to run with electron, as single command `chocolate-bars` ?
 * [ ] test from cli, as global install
