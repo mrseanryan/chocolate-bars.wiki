@@ -25,4 +25,6 @@
 ## future
 
 * [ ] how to run with electron, as single command `chocolate-bars` ?
+- could run electron as new process from in node cli 
+
 * [ ] test from cli, as global install
