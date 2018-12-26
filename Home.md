@@ -8,7 +8,11 @@
 
 * [x] show image thumbnail (via sharp)
 
-* [ ] limit to 25 images
+* [x] limit to 100 images
+
+* [x] optimize - resize 1 image at a time
+
+* [ ] add react
 
 * [ ] add grid structure to dynamic HTML (react ?)
 
@@ -18,8 +22,9 @@
 
 * [ ] show exif tags where available (JPEG files)
 
-* [ ] optimize - resize 1 image at a time
 * [ ] add paging, so remove limit
+
+* [ ] add browse button -> select a folder
 
 ---
 ## future
