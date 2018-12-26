@@ -12,9 +12,7 @@
 
 * [x] optimize - resize 1 image at a time
 
-* [ ] add react
-
-* [ ] add grid structure to dynamic HTML (react ?)
+* [ ] add grid structure to dynamic HTML (~~react~~)
 
 * [ ] show histogram (bars background!)
 
@@ -26,8 +24,12 @@
 
 * [ ] add browse button -> select a folder
 
+* [ ] test from cli, as global install (need to run electron)
+
 ---
 ## future
+
+* [ ] add react
 
 * [ ] package properly
 https://github.com/iRath96/electron-react-typescript-boilerplate
@@ -39,5 +41,3 @@ https://www.electron.build/multi-platform-build
 
 * [ ] how to run with electron, as single command `chocolate-bars` ?
 - could run electron as new process from in node cli 
-
-* [ ] test from cli, as global install
