@@ -29,6 +29,12 @@
 ---
 ## future
 
+* [ ] package properly
+https://electron-react-boilerplate.js.org/docs/en/packaging
+
+* [ ] target multiple platforms via travis
+https://www.electron.build/multi-platform-build
+
 * [ ] how to run with electron, as single command `chocolate-bars` ?
 - could run electron as new process from in node cli 
 
