@@ -12,7 +12,9 @@
 
 * [x] optimize - resize 1 image at a time
 
-* [ ] add grid structure to dynamic HTML (~~react~~)
+* [x] add grid structure to dynamic HTML (~~react~~)
+
+* [ ] sort images smallest first (perf) then by filename
 
 * [ ] show histogram (bars background!)
 
@@ -28,6 +30,10 @@
 
 ---
 ## future
+
+* [ ] ? add searching - at least by filename
+
+* [ ] view switch to master / detail - master is just grid of images
 
 * [ ] add react
 
