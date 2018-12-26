@@ -17,6 +17,8 @@
 * [ ] sort images smallest first (perf) then by filename
 
 * [ ] show histogram (bars background!)
+- avg of rgb
+- later: filter radio all/r/g/b
 
 * [ ] show additional image properties such as file size, image size
 
