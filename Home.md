@@ -30,6 +30,8 @@
 ## future
 
 * [ ] package properly
+https://github.com/iRath96/electron-react-typescript-boilerplate
+
 https://electron-react-boilerplate.js.org/docs/en/packaging
 
 * [ ] target multiple platforms via travis
