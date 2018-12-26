@@ -14,9 +14,9 @@
 
 * [x] add grid structure to dynamic HTML (~~react~~)
 
-* [ ] sort images smallest first (perf) then by filename
+* [x] sort images smallest first (perf) then by filename
 
-* [ ] show histogram (bars background!)
+* [x] show histogram (bars background!)
 - avg of rgb
 - later: filter radio all/r/g/b
 
