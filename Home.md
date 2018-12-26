@@ -30,6 +30,11 @@
 
 * [ ] test from cli, as global install (need to run electron)
 
+* [ ] how to run with electron, as single command `chocolate-bars` ?
+- could run electron as new process from in node cli 
+- see example! 
+https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
+
 ---
 ## future
 
@@ -46,6 +51,3 @@ https://electron-react-boilerplate.js.org/docs/en/packaging
 
 * [ ] target multiple platforms via travis
 https://www.electron.build/multi-platform-build
-
-* [ ] how to run with electron, as single command `chocolate-bars` ?
-- could run electron as new process from in node cli 
