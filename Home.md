@@ -20,7 +20,7 @@
 - avg of rgb
 - later: filter radio all/r/g/b
 
-* [ ] show additional image properties such as file size, image size
+* [x] show additional image properties such as file size, image size
 
 * [ ] show exif tags where available (JPEG files)
 
