@@ -2,6 +2,8 @@
 
 # chocolate-bars TODO
 
+- [ ] fix: pager buttons do not scroll - could make them double up - `D:/Dropbox/Photos/tempToSort/2018_Romainia-big-camera`
+
 - [ ] refactor - especially `renderer.ts`
 
 - [ ] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
