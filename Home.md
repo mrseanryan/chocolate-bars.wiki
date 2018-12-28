@@ -3,6 +3,7 @@
 # chocolate-bars TODO
 
 * [ ] add paging, so remove limit
+- page by time range - div N sections make labels from moment.js
 
 * [ ] add browse button -> select a folder
 
