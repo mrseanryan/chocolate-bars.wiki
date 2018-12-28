@@ -2,5 +2,34 @@
 
 # DONE
 
-_Done items will be moved to here._
+_Done items are moved to here._
+
+* [x] setup infra
+
+* [x] scan a folder of images and present a browsable summary
+
+* [x] show image thumbnail (via sharp)
+
+* [x] limit to 100 images
+
+* [x] optimize - resize 1 image at a time
+
+* [x] add grid structure to dynamic HTML (~~react~~)
+
+* [x] sort images smallest first (perf) then by filename
+
+* [x] show histogram (bars background!)
+- avg of rgb
+- later: filter radio all/r/g/b
+
+* [x] show additional image properties such as file size, image size
+
+* [x] show exif tags where available (JPEG files)
+
+* [x] test from cli, as global install (need to run electron)
+
+* [x] how to run with electron, as single command `chocolate-bars` ?
+- could run electron as new process from in node cli 
+- see example! 
+https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
 
