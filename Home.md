@@ -22,15 +22,15 @@
 
 * [x] show additional image properties such as file size, image size
 
-* [ ] show exif tags where available (JPEG files)
+* [x] show exif tags where available (JPEG files)
 
 * [ ] add paging, so remove limit
 
 * [ ] add browse button -> select a folder
 
-* [ ] test from cli, as global install (need to run electron)
+* [x] test from cli, as global install (need to run electron)
 
-* [ ] how to run with electron, as single command `chocolate-bars` ?
+* [x] how to run with electron, as single command `chocolate-bars` ?
 - could run electron as new process from in node cli 
 - see example! 
 https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
@@ -40,7 +40,7 @@ https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
 
 * [ ] ? add searching - at least by filename
 
-* [ ] view switch to master / detail - master is just grid of images
+* ~~view switch to master / detail - master is just grid of images~~
 
 * [ ] add react
 
