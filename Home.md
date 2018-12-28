@@ -10,7 +10,7 @@
 
 * [x] responsive layout - images no rows?
 
-* [ ] add browse button (to right of title) -> select a folder
+* [x] add browse button (to right of title) -> select a folder
 
 * [ ] add simple paging, so remove limit
 - just divide images into groups of size 100 images
