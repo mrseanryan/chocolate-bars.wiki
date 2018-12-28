@@ -13,8 +13,9 @@
 * [ ] add browse button -> select a folder
 
 * [ ] add paging, so remove limit
+- get mod time of all images (use exif if available)
 - page by time range - div N sections make labels from moment.js
-- cloud of tags?
+- cloud of 'date' tags
 
 ---
 ## future
