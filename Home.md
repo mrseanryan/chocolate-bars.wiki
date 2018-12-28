@@ -2,6 +2,8 @@
 
 # chocolate-bars TODO
 
+- [ ] make selection more obvious
+
 * [ ] add paging, so remove limit
 - page by time range - div N sections make labels from moment.js
 
