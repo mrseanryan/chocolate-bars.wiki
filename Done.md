@@ -33,3 +33,20 @@ _Done items are moved to here._
 - see example! 
 https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
 
+- [x] make selection more obvious
+
+- [x] auto select first
+
+- [x] add loading indicator
+
+* [x] responsive layout - images no rows?
+
+* [x] add browse button (to right of title) -> select a folder
+
+* [x] add simple paging, so remove limit
+- just divide images into groups of size 100 images
+- link table at right of images
+- auto select the 1st link (page)
+
+- [x] add 'you tube full screen' overlay button to each image
+
