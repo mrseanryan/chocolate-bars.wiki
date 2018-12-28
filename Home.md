@@ -2,6 +2,8 @@
 
 # chocolate-bars TODO
 
+- [ ] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
+
 - [ ] make input arg optional -> auto open browse
 
 ---
