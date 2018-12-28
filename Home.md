@@ -2,11 +2,11 @@
 
 # chocolate-bars TODO
 
-- [ ] fix: pager buttons do not scroll - could make them double up - `D:/Dropbox/Photos/tempToSort/2018_Romainia-big-camera`
+- [x] fix: pager buttons do not scroll - could make them double up - `D:/Dropbox/Photos/tempToSort/2018_Romainia-big-camera`
 
-- [ ] up page size to 40 or 60
+- [x] up page size to 80 ~~40 or 60~~
 
-- [ ] resize: check if newer image already in tmp
+- [x] resize: check if newer image already in tmp
 
 - [ ] refactor - especially `renderer.ts`
 
