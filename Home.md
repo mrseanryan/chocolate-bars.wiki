@@ -10,12 +10,14 @@
 
 * [x] responsive layout - images no rows?
 
-* [ ] add browse button -> select a folder
+* [ ] add browse button (to right of title) -> select a folder
 
 * [ ] add paging, so remove limit
 - get mod time of all images (use exif if available)
 - page by time range - div N sections make labels from moment.js
-- cloud of 'date' tags
+- N = 12 ? (or less if less images)
+- cloud of 'date' tags at right of images
+- auto select the 1st tag (page)
 
 ---
 ## future
