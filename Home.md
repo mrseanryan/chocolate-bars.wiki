@@ -12,17 +12,17 @@
 
 * [x] add browse button (to right of title) -> select a folder
 
-* [ ] add simple paging, so remove limit
+* [x] add simple paging, so remove limit
 - just divide images into groups of size 100 images
 - link table at right of images
 - auto select the 1st link (page)
+
+- [x] add 'you tube full screen' overlay button to each image
 
 - [ ] make input arg optional -> auto open browse
 
 ---
 ## more features
-
-- [ ] add 'you tube full screen' overlay button to each image
 
 - [ ] fix orientation (need to read exif, and re-load the image)
 
