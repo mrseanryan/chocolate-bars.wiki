@@ -2,18 +2,20 @@
 
 # chocolate-bars TODO
 
-- [ ] make selection more obvious
+- [x] make selection more obvious
 
-- [ ] auto select first
+- [x] auto select first
 
-- [ ] add loading indicator
+- [x] add loading indicator
 
-* [ ] add paging, so remove limit
-- page by time range - div N sections make labels from moment.js
+* [x] responsive layout - images no rows?
 
 * [ ] add browse button -> select a folder
 
-* [ ] responsive layout - images no rows?
+* [ ] add paging, so remove limit
+- page by time range - div N sections make labels from moment.js
+- cloud of tags?
+
 ---
 ## future
 
