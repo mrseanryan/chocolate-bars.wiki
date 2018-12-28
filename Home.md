@@ -18,6 +18,14 @@
 - auto select the 1st link (page)
 
 ---
+## more features
+
+- [ ] add 'you tube full screen' overlay button to each image
+- [ ] listen for delete key
+- [ ] multi select, 'Move' button -> moves to folder, refreshes
+
+
+---
 ## future
 
 * [ ] add advanced paging (by dates)
