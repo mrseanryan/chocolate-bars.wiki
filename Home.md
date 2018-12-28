@@ -12,15 +12,19 @@
 
 * [ ] add browse button (to right of title) -> select a folder
 
-* [ ] add paging, so remove limit
-- get mod time of all images (use exif if available)
-- page by time range - div N sections make labels from moment.js
-- N = 12 ? (or less if less images)
-- cloud of 'date' tags at right of images
-- auto select the 1st tag (page)
+* [ ] add simple paging, so remove limit
+- just divide images into groups of size 100 images
+- link table at right of images
+- auto select the 1st link (page)
 
 ---
 ## future
+
+* [ ] add advanced paging (by dates)
+- get mod time of all images (use exif if available - but perf!)
+- page by time range - div N sections make labels from moment.js
+- N = 12 ? (or less if less images)
+- cloud of 'date' tags at right of images
 
 * [ ] ? add searching - at least by filename
 
