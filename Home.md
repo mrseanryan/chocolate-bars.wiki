@@ -17,13 +17,17 @@
 - link table at right of images
 - auto select the 1st link (page)
 
+- [ ] make input arg optional -> auto open browse
+
 ---
 ## more features
 
 - [ ] add 'you tube full screen' overlay button to each image
+
+- [ ] fix orientation (need to read exif, and re-load the image)
+
 - [ ] listen for delete key
 - [ ] multi select, 'Move' button -> moves to folder, refreshes
-
 
 ---
 ## future
