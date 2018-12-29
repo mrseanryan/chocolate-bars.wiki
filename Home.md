@@ -5,6 +5,14 @@
 - [ ] make input arg optional -> auto open browse
 
 ---
+# favourite images (like Picasa)
+
+- [ ] star a photo when selected or expanded
+- store stars in sqlLite in that folder - or json
+- [ ] add key support when expanded: left, right, space/* = star/unstar
+- [ ] move starred to ...
+
+---
 ## more features
 
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
