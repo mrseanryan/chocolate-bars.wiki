@@ -12,7 +12,9 @@
 - [x] add key support when expanded: left, right, space/* = star/unstar
 - [x] move starred to ...
 
-- [ ] investigate/fix errors with `ImageFinder` trying to load moved file
+- [ ] investigate/fix errors with `ImageFinder` trying to load moved file - causes only 1 page to show after move starred - not waiting for fs.rename ?
+
+- [ ] do not reset page index on moved starred
 
 ---
 ## more features
