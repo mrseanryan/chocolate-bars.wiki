@@ -50,3 +50,12 @@ https://gist.github.com/etpinard/26731a74bd746bc471ffeeafdc58612b
 
 - [x] add 'you tube full screen' overlay button to each image
 
+- [x] fix: pager buttons do not scroll - could make them double up - `D:/Dropbox/Photos/tempToSort/2018_Romainia-big-camera`
+
+- [x] up page size to 80 ~~40 or 60~~
+
+- [x] resize: check if newer image already in tmp
+
+- [x] refactor - especially `renderer.ts`
+
+- [x] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
