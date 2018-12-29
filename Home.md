@@ -8,9 +8,9 @@
 
 - [x] resize: check if newer image already in tmp
 
-- [ ] refactor - especially `renderer.ts`
+- [x] refactor - especially `renderer.ts`
 
-- [ ] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
+- [x] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
 
 - [ ] make input arg optional -> auto open browse
 
