@@ -7,10 +7,12 @@
 ---
 # favourite images (like Picasa)
 
-- [ ] star a photo when selected or expanded
+- [x] star a photo when selected or expanded
 - store stars in sqlLite in that folder - or json
-- [ ] add key support when expanded: left, right, space/* = star/unstar
-- [ ] move starred to ...
+- [x] add key support when expanded: left, right, space/* = star/unstar
+- [x] move starred to ...
+
+- [ ] investigate/fix errors with `ImageFinder` trying to load moved file
 
 ---
 ## more features
