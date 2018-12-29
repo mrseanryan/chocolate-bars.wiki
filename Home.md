@@ -19,8 +19,8 @@
 
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
 
-- [ ] listen for delete key
-- [ ] multi select, 'Move' button -> moves to folder, refreshes
+- [ ] ?(dangerous!) listen for delete key
+- [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
 ---
 ## future
