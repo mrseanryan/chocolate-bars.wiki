@@ -2,22 +2,12 @@
 
 # chocolate-bars TODO
 
-- [x] fix: pager buttons do not scroll - could make them double up - `D:/Dropbox/Photos/tempToSort/2018_Romainia-big-camera`
-
-- [x] up page size to 80 ~~40 or 60~~
-
-- [x] resize: check if newer image already in tmp
-
-- [x] refactor - especially `renderer.ts`
-
-- [x] use latest `tslint-config-standard-sr` - Greenkeeper should find it ...
-
 - [ ] make input arg optional -> auto open browse
 
 ---
 ## more features
 
-- [ ] fix orientation (need to read exif, and re-load the image)
+- [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
 
 - [ ] listen for delete key
 - [ ] multi select, 'Move' button -> moves to folder, refreshes
