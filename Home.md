@@ -25,6 +25,8 @@
 
 - [ ] support image types other than JPG - especially `TIFF, PNG`
 
+- [ ] allow collapse detail pane - store state
+
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
 
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
