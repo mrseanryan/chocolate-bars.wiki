@@ -10,16 +10,18 @@
 - [x] add key support when expanded: left, right, space/* = star/unstar
 - [x] move starred to ...
 
-- [ ] investigate/fix errors with `ImageFinder` trying to load moved file - causes only 1 page to show after move starred - not waiting for fs.rename ?
+- [x] investigate/fix errors with `ImageFinder` trying to load moved file - causes only 1 page to show after move starred - not waiting for fs.rename ?
 
-- [ ] do not reset page index on moved starred
-
-- [ ] avoid adding 1st page button until adding 2nd
+- [x] do not reset page index on moved starred
 
 ---
 ## maintenance
 
+- [x] avoid adding 1st page button until adding 2nd
+
 - [x] add keyword electron
+
+- [ ] fix: reading the JSON at same time as writing
 
 - [ ] make input arg optional -> auto open browse
 
@@ -28,9 +30,10 @@
 ---
 ## more features
 
+- [ ] ?(dangerous!) listen for delete key
+
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
 
-- [ ] ?(dangerous!) listen for delete key
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
 ---
