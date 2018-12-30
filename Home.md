@@ -2,12 +2,6 @@
 
 # chocolate-bars TODO
 
-- [ ] add keyword electron
-
-- [ ] make input arg optional -> auto open browse
-
-- [ ] perf: stagger image rendering: q of groups - via yield?
-
 ---
 # favourite images (like Picasa)
 
@@ -21,6 +15,15 @@
 - [ ] do not reset page index on moved starred
 
 - [ ] avoid adding 1st page button until adding 2nd
+
+---
+## maintenance
+
+- [x] add keyword electron
+
+- [ ] make input arg optional -> auto open browse
+
+- [ ] perf: stagger image rendering: q of groups - via yield?
 
 ---
 ## more features
