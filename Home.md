@@ -21,6 +21,8 @@
 
 - [x] (dangerous!) listen for delete key
 
+- [ ] on move or delete, do not rebuild the pages, just update *this* page
+
 - [ ] support image types other than JPG - especially `TIFF, PNG`
 
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
