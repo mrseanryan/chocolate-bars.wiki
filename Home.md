@@ -3,7 +3,7 @@
 # chocolate-bars TODO
 
 ---
-# favourite images (like Picasa)
+# favorite images (like Picasa)
 
 - [x] star a photo when selected or expanded
 - store stars in sqlLite in that folder - or json
@@ -30,7 +30,7 @@
 ---
 ## more features
 
-- [ ] ?(dangerous!) listen for delete key
+- [x] (dangerous!) listen for delete key
 
 - [ ] support image types other than JPG - especially `TIFF, PNG`
 
