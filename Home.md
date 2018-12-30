@@ -14,14 +14,14 @@
 
 - [x] do not reset page index on moved starred
 
+- [ ] fix: reading the JSON at same time as writing
+
 ---
 ## maintenance
 
 - [x] avoid adding 1st page button until adding 2nd
 
 - [x] add keyword electron
-
-- [ ] fix: reading the JSON at same time as writing
 
 - [ ] make input arg optional -> auto open browse
 
