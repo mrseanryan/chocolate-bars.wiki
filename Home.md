@@ -16,6 +16,8 @@
 
 - [ ] do not reset page index on moved starred
 
+- [ ] avoid adding 1st page button until adding 2nd
+
 ---
 ## more features
 
