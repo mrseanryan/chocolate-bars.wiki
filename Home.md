@@ -3,7 +3,7 @@
 # chocolate-bars TODO
 
 ---
-- [ ] fix: reading the JSON at same time as writing
+- [ ] fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
 
 ---
 ## maintenance
