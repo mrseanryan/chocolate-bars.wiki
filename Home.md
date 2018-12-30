@@ -6,6 +6,8 @@
 
 - [ ] make input arg optional -> auto open browse
 
+- [ ] perf: stagger image rendering: q of groups - via yield?
+
 ---
 # favourite images (like Picasa)
 
