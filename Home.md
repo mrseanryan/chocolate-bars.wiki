@@ -3,17 +3,6 @@
 # chocolate-bars TODO
 
 ---
-# favorite images (like Picasa)
-
-- [x] star a photo when selected or expanded
-- store stars in sqlLite in that folder - or json
-- [x] add key support when expanded: left, right, space/* = star/unstar
-- [x] move starred to ...
-
-- [x] investigate/fix errors with `ImageFinder` trying to load moved file - causes only 1 page to show after move starred - not waiting for fs.rename ?
-
-- [x] do not reset page index on moved starred
-
 - [ ] fix: reading the JSON at same time as writing
 
 ---
