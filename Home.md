@@ -32,6 +32,8 @@
 
 - [ ] ?(dangerous!) listen for delete key
 
+- [ ] support image types other than JPG - especially `TIFF, PNG`
+
 - [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
 
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
