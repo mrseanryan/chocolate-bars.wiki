@@ -2,6 +2,8 @@
 
 # chocolate-bars TODO
 
+- [ ] add keyword electron
+
 - [ ] make input arg optional -> auto open browse
 
 ---
