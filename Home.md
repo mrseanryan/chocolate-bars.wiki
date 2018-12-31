@@ -5,7 +5,7 @@
 - [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
 
-- [ ] fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
+- (mitigated) fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
 
 ---
 ## maintenance
