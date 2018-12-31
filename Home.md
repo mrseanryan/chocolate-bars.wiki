@@ -2,7 +2,9 @@
 
 # chocolate-bars TODO
 
----
+- [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
+- could rotate in-browser, by adding car class (so no re-load)
+
 - [ ] fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
 
 ---
@@ -26,9 +28,6 @@
 - [ ] support image types other than JPG - especially `TIFF, PNG`
 
 - [ ] allow collapse detail pane - store state
-
-- [ ] fix orientation (need to read exif, and re-load the image) [works auto when viewed in new window] 
-- could rotate in-browser
 
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
