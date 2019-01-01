@@ -2,7 +2,7 @@
 
 # chocolate-bars TODO
 
-- [ ] refactor: ex keyboard controller
+- [x] refactor: ex keyboard controller
 
 - [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
