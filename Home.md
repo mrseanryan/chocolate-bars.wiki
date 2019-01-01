@@ -2,6 +2,8 @@
 
 # chocolate-bars TODO
 
+- [ ] refactor: ex keyboard controller
+
 - [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
 
@@ -27,7 +29,7 @@
 
 - [ ] support image types other than JPG - especially `TIFF, PNG`
 
-- [ ] allow collapse detail pane - store state
+- [ ] allow collapse detail pane - store state. Also add as cli option.
 
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
