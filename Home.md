@@ -6,6 +6,10 @@
 
 - [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
+OR use library:
+
+https://www.npmjs.com/package/jpeg-autorotate
+- [ ] add dev dependency + test script -> test images: https://github.com/recurser/exif-orientation-examples
 
 - (mitigated) fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
 
@@ -21,13 +25,47 @@
 - [ ] perf: stagger image rendering: q of groups - via yield?
 
 ---
+## more image formats (PNG, TIFF)
+
+### PNG
+
+- resizing
+	sharp (PNG, JPEG)
+
+- histogram
+	histogram - JPEG PNG
+
+- exif
+	not fully supported in PNG!
+	exif tags ref: http://www.exiv2.org/tags.html
+
+- google API
+	PNG8
+	PNG24
+
+### TIFF
+
+- resizing
+	fallback to JIMP (slower?)
+	https://www.npmjs.com/package/jimp
+
+- histogram
+	Parses TIFF files, but not compressed
+	https://www.npmjs.com/package/tiff
+	? use jimp
+
+- exif
+	https://www.npmjs.com/package/exif-parser
+
+- google API
+	TIFF
+
+---
 ## more features
 
 - [x] (dangerous!) listen for delete key
 
 - [ ] on move or delete, do not rebuild the pages, just update *this* page
-
-- [ ] support image types other than JPG - especially `TIFF, PNG`
 
 - [ ] allow collapse detail pane - store state. Also add as cli option.
 
