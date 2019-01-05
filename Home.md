@@ -6,7 +6,7 @@
 
 - [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
-OR use library: (more reliable - can have 'reverse' orientation)
+OR use library: (more reliable but slower - can have 'reverse' orientation)
 
 https://www.npmjs.com/package/jpeg-autorotate
 - [ ] add dev dependency + test script -> test images: https://github.com/recurser/exif-orientation-examples
