@@ -27,7 +27,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 ---
 ## more image formats (PNG, TIFF)
 
-### PNG
+### [done] PNG
 
 - resizing
 	sharp (PNG, JPEG)
