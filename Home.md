@@ -4,12 +4,12 @@
 
 - [x] refactor: ex keyboard controller
 
-- [ ] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
+- [x] fix orientation (need to read exif, ~~and re-load the image~~) [works auto when viewed in new window] 
 - could rotate in-browser, by adding css class (so no re-load)
-OR use library: (more reliable but slower - can have 'reverse' orientation)
-
+~~OR use library: (more reliable but slower - can have 'reverse' orientation)~~
 https://www.npmjs.com/package/jpeg-autorotate
-- [ ] add dev dependency + test script -> test images: https://github.com/recurser/exif-orientation-examples
+
+- [x] add dev dependency + test script -> test images: https://github.com/recurser/exif-orientation-examples
 
 - (mitigated) fix: reading the JSON at same time as writing - add retry on read fail, after delay 1s
 
@@ -52,12 +52,12 @@ https://www.npmjs.com/package/jpeg-autorotate
 - histogram
 	Parses TIFF files, but not compressed
 	https://www.npmjs.com/package/tiff
-	? use jimp
+	? use JIMP
 
 - exif
 	https://www.npmjs.com/package/exif-parser
 
-- google API
+- (google API)
 	TIFF
 
 ---
@@ -84,7 +84,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 * ~~view switch to master / detail - master is just grid of images~~
 
-* [ ] add react
+* [ ] add react - rebuild 2.0 with an *updated* electron-react starter
 
 * [ ] package properly
 https://github.com/iRath96/electron-react-typescript-boilerplate
