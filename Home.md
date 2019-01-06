@@ -56,6 +56,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 - exif
 	https://www.npmjs.com/package/exif-parser
+	- does this include 'color=sRGB' - i.c. exif has this 
 
 - (google API)
 	TIFF
