@@ -66,7 +66,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 - [x] (dangerous!) listen for delete key
 
-- [ ] add -subDirs option
+- [ ] add -subDirs option, then only write json on toggle star. allow copy as alt to move. Test for cals.
 
 - [ ] on move or delete, do not refresh the page, just update *this* page. Test nav back/fwd
 
