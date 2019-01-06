@@ -66,7 +66,9 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 - [x] (dangerous!) listen for delete key
 
-- [ ] on move or delete, do not rebuild the pages, just update *this* page
+- [ ] add -subDirs option
+
+- [ ] on move or delete, do not refresh the page, just update *this* page. Test nav back/fwd
 
 - [ ] allow collapse detail pane - store state. Also add as cli option.
 
