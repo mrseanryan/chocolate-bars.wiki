@@ -25,7 +25,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 - [ ] perf: stagger image rendering: q of groups - via yield?
 
 ---
-## more image formats (PNG, TIFF)
+## more image formats (PNG, TIFF, GIF)
 
 ### [done] PNG
 
