@@ -61,6 +61,19 @@ https://www.npmjs.com/package/jpeg-autorotate
 - (google API)
 	TIFF
 
+### GIF
+
+video: take 1st frame
+
+- resizing
+	fallback to JIMP (slower?)
+	https://www.npmjs.com/package/jimp
+
+- histogram
+	? use JIMP
+
+- exif - n/a
+
 ---
 ## more features
 
