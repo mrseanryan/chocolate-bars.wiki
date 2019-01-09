@@ -88,6 +88,24 @@ video: take 1st frame
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
 ---
+## rebuild! - better installer
+
+* [ ] try rebuild via electronforge
+
+- https://electronforge.io/
+- https://medium.freecodecamp.org/how-to-easily-build-desktop-apps-with-html-css-and-javascript-d3e3f03f95a5
+
+* [ ] add react - rebuild 2.0 with an *updated* electron-react starter
+
+* [ ] package properly
+https://github.com/iRath96/electron-react-typescript-boilerplate
+
+https://electron-react-boilerplate.js.org/docs/en/packaging
+
+* [ ] target multiple platforms via travis
+https://www.electron.build/multi-platform-build
+
+---
 ## future
 
 * [ ] add advanced paging (by dates)
@@ -99,13 +117,3 @@ video: take 1st frame
 * [ ] ? add searching - at least by filename
 
 * ~~view switch to master / detail - master is just grid of images~~
-
-* [ ] add react - rebuild 2.0 with an *updated* electron-react starter
-
-* [ ] package properly
-https://github.com/iRath96/electron-react-typescript-boilerplate
-
-https://electron-react-boilerplate.js.org/docs/en/packaging
-
-* [ ] target multiple platforms via travis
-https://www.electron.build/multi-platform-build
