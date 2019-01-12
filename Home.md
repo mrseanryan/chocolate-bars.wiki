@@ -22,7 +22,7 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 - [ ] make input arg optional -> auto open browse
 
-- [ ] perf: stagger image rendering: q of groups - via yield?
+- [ ] perf: stagger image rendering: q of groups - via yield? -  a StaggeredPromise ?
 
 ---
 ## more image formats (PNG, TIFF, GIF)
@@ -96,6 +96,8 @@ video: take 1st frame
 - https://medium.freecodecamp.org/how-to-easily-build-desktop-apps-with-html-css-and-javascript-d3e3f03f95a5
 
 * [ ] add react - rebuild 2.0 with an *updated* electron-react starter
+
+* [ ] ? Move to a hamburger menu - to save screen space
 
 * [ ] package properly
 https://github.com/iRath96/electron-react-typescript-boilerplate
