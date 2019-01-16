@@ -92,7 +92,12 @@ video: take 1st frame
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
 ---
-## rebuild! - better installer
+## persistence
+
+* [ ] try [lokijs](http://lokijs.org/#/)
+
+---
+## rebuild! - better installer, UI
 
 * [ ] try rebuild via electronforge
 
