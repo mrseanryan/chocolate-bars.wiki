@@ -85,7 +85,7 @@ video: take 1st frame
 
 - [x] add -subDirs option, then only write json on toggle star. Test for cals.
 
-- [ ] stars should be for *this* page only on move, copy
+- [x] stars should be for *this* page only on move, copy
 
 - [ ] on move or delete, do not refresh the page, just update *this* page. Test nav back/fwd
 
