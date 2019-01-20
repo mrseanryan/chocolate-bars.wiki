@@ -55,6 +55,8 @@ https://www.npmjs.com/package/jpeg-autorotate
 	? use JIMP
 
 - exif
+        - test current ExifReader
+        - else try:
 	https://www.npmjs.com/package/exif-parser
 	- does this include 'color=sRGB' - i.c. exif has this via 'ColorSpace'
 
