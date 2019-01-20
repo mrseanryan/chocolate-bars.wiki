@@ -20,6 +20,10 @@ https://www.npmjs.com/package/jpeg-autorotate
 
 - [x] add keyword electron
 
+- [ ] close stream after read exif
+
+- [ ] test img crafts from cal - if no small img, show orig
+
 - [ ] make input arg optional -> auto open browse
 
 - [ ] perf: stagger image rendering: q of groups - via yield? -  a StaggeredPromise ?
