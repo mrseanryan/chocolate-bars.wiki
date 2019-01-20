@@ -93,7 +93,7 @@ video: take 1st frame
 
 - [ ] ?(stars makes this obsolete) multi select, 'Move' button -> moves to folder, refreshes
 
-- [ ] detect missing color space - ref http://exif.regex.info/exif.cgi
+- [ ] (image-checker?) detect missing color space - ref http://exif.regex.info/exif.cgi
 
 ---
 ## persistence
